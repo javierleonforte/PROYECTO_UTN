@@ -75,11 +75,21 @@ header button {
 
 .iconos button:first-child {
     transition: color .3s ease;
+    margin-left: 10px;
 }
 
 .iconos button:first-child:hover {
     color: var(--color-primary);
 }
+
+.iconos button:last-child {
+    transition: color .3s ease;
+}
+
+.iconos button:last-child:hover {
+    color: var(--color-primary);
+}
+
 
 .logo {
     display: flex;
@@ -440,5 +450,13 @@ footer {
 @media screen and (min-width: 1500px) {
     body {
         padding: 0 254px;
+    }
+
+    .iconos {
+        text-wrap: nowrap;
+    }
+
+    .boton__li {
+        text-wrap: nowrap;
     }
 }
