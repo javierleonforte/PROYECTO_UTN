@@ -18,7 +18,6 @@
 
 body {
     background-color: var(--color-alternative);
-    padding: 0 24px;
     font-family: "Inter", sans-serif;
 }
 
@@ -35,7 +34,15 @@ header {
     min-height: 52px;
     position: sticky;
     top: 0;
+    z-index: 10;
     background-color: var(--color-alternative);
+    width: 100%;
+    padding: 0 24px;
+}
+
+main, footer {
+    padding-left: 24px;
+    padding-right: 24px;
 }
 
 header button {
@@ -357,11 +364,7 @@ footer {
     }
 }
 
-@media screen and (min-width: 720px) {
-    body{ 
-        padding: 0 24px;
-    }
-
+@media screen and (min-width: 750px) {
     h1 {
         font-size: 48px;
     }
@@ -452,8 +455,12 @@ footer {
 }
 
 @media screen and (min-width: 1440px) {
-    body {
+    header, main {
         padding: 0 254px;
+    }
+
+    footer{ 
+        padding: 32px 254px;
     }
 
     .iconos {
